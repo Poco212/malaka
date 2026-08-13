@@ -1,0 +1,4 @@
+[26-Sep-2023 15:40:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Requests_Auth" not found in /home/pressipmiac/public_html/wp-includes/Requests/Auth/Basic.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/pressipmiac/public_html/wp-includes/Requests/Auth/Basic.php on line 18

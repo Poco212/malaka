@@ -1,0 +1,7 @@
+[13-Mar-2023 16:25:04 UTC] PHP Warning:  Constant WP_ALLOW_MULTISITE already defined in /home/pressipmiac/public_html/wp-setting.php on line 8
+[02-Mar-2026 18:57:36 UTC] PHP Fatal error:  Uncaught wfWAFStorageFileException: Unable to verify temporary file contents for atomic writing. in /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php:52
+Stack trace:
+#0 /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php(659): wfWAFStorageFile::atomicFilePutContents('/home/pressipmi...', '<?php exit('Acc...')
+#1 [internal function]: wfWAFStorageFile->saveConfig('synced')
+#2 {main}
+  thrown in /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php on line 52

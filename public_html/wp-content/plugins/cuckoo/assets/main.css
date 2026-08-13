@@ -1,0 +1,114 @@
+.book .detail .row, 
+.case .detail .row{
+    gap: 10px 0;
+}
+
+.publisher .col, 
+.publisher [class*=" col-"], 
+.publisher [class^='col-'] {
+    padding: 0;
+}
+
+.publisher p{
+    font-size: .85em;
+}
+
+.publisher .detail p{
+    margin: 0;
+}
+
+.publisher .item{
+    background: no-repeat padding-box #fff;
+    box-shadow: 0 20px 40px #00458b1a;
+    padding: 1em 0.5em;
+    width: 90%;
+    margin: 0;
+}
+
+.publisher .price{
+    font-weight: 600;
+}
+
+.publisher h4 {
+    margin-top: 2em;
+    border-bottom: 1px solid orange;
+}
+
+.publisher .item h6 {
+    border-right: 2px solid orange;
+    margin: 0;
+}
+
+.publisher .meta-main h1{
+    margin-top: 0;
+}
+
+.publisher .meta-main .description h5{
+    border-left: 3px solid orange;
+    padding-left: .75em;
+}
+
+.publisher .meta-main .description p{
+    font-size: .875em;
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+
+    .publisher .meta-main.ml-5{
+        margin-left: 0;
+    }
+
+    .publisher .meta-main h1{
+        margin-top: 1em;
+    }
+}
+
+
+@media (max-width: 1200px) {
+
+    #publishing{
+        padding-top: 0;
+    }
+
+    .publisher .meta-main.ml-5{
+        margin-left: 0;
+    }
+
+    #publishing .main {
+        margin-top: 3em;
+    }
+
+    #publishing .con{
+        margin-top: 0;
+    }
+
+    #publishing .main .col, 
+    #publishing .main [class*=" col-"], 
+    #publishing .main [class^='col-'],
+    #publishing .filter .col, 
+    #publishing .filter [class*=" col-"], 
+    #publishing .filter [class^='col-'] {
+        padding: 0;
+    }
+
+    #publishing #side-filter.mobile-open.active {
+        position: relative !important;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+
+    #publishing #side-filter.mobile-open .filter{
+        width: 100%;
+    }
+
+    #publishing .sub-head{
+        border: 1px solid var(--color-accent);
+        padding: 0.5em 1em;
+        text-align: center;
+        border-radius: 50px;
+        width: fit-content;
+        font-size: .9em;
+    }
+}

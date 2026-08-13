@@ -1,0 +1,12 @@
+[08-Jul-2025 06:26:45 UTC] PHP Warning:  Undefined array key 4 in /home/pressipmiac/public_html/wp-admin/includes/menu.php on line 330
+[08-Jul-2025 06:26:45 UTC] PHP Warning:  Undefined array key 4 in /home/pressipmiac/public_html/wp-admin/includes/menu.php on line 330
+[08-Jul-2025 06:26:45 UTC] PHP Warning:  Undefined array key 4 in /home/pressipmiac/public_html/wp-admin/includes/menu.php on line 350
+[08-Jul-2025 06:26:45 UTC] PHP Warning:  Undefined array key 4 in /home/pressipmiac/public_html/wp-admin/includes/menu.php on line 245
+[08-Jul-2025 06:26:46 UTC] PHP Warning:  Undefined array key 1 in /home/pressipmiac/public_html/wp-admin/menu-header.php on line 173
+[08-Jul-2025 06:26:46 UTC] PHP Warning:  Undefined array key 1 in /home/pressipmiac/public_html/wp-admin/menu-header.php on line 173
+[02-Mar-2026 18:57:29 UTC] PHP Fatal error:  Uncaught wfWAFStorageFileException: Unable to verify temporary file contents for atomic writing. in /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php:52
+Stack trace:
+#0 /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php(659): wfWAFStorageFile::atomicFilePutContents('/home/pressipmi...', '<?php exit('Acc...')
+#1 [internal function]: wfWAFStorageFile->saveConfig('synced')
+#2 {main}
+  thrown in /home/pressipmiac/public_html/wp-content/plugins/wordfence/vendor/wordfence/wf-waf/src/lib/storage/file.php on line 52
